@@ -1,0 +1,123 @@
+/* src/App.css - Estilos para o Altar de Registro */
+
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #fca311;
+    text-shadow: 2px 2px 4px #000;
+}
+
+header h2 {
+    font-size: 1.5rem;
+    color: #e5e5e5;
+    margin-top: -10px;
+    font-weight: normal;
+}
+
+.card {
+    background-color: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #0f3460;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.mensagem {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-style: italic;
+    border-left: 4px solid #fca311;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    text-align: left;
+    font-weight: bold;
+    color: #e5e5e5;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #533483;
+    background-color: #0f3460;
+    color: #e0e0e0;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #fca311;
+    box-shadow: 0 0 10px #fca311;
+}
+
+.lgpd-aviso {
+    font-size: 0.8rem;
+    color: #a0a0a0;
+    text-align: center;
+    margin-top: -5px;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fca311;
+    color: #16213e;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #ffb742;
+    transform: translateY(-2px);
+}
+
+.resultado {
+    text-align: center;
+}
+.resultado h2 {
+    color: #fca311;
+}
+
+.gamificacao-msg {
+    background-color: #fca311;
+    color: #16213e;
+    font-weight: bold;
+    border-left: 4px solid #16213e;
+}
+.aluno-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.aluno-check label { margin: 0; }
+.aluno-check input { width: auto; }
